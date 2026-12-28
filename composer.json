@@ -1,0 +1,45 @@
+{
+    "name": "xoops/xtf",
+    "description": "XTF - XOOPS Theme Framework",
+    "type": "library",
+    "license": "GPL-2.0-or-later",
+    "homepage": "https://xoops.org",
+    "authors": [
+        {
+            "name": "XOOPS Project",
+            "email": "contact@xoops.org",
+            "role": "Maintainer"
+        }
+    ],
+    "require": {
+        "php": "^8.4",
+        "xoops/xmf": "^2.0"
+    },
+    "require-dev": {
+        "phpunit/phpunit": "^12.5 || ^13.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "Xtf\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "Xtf\\Tests\\": "tests/"
+        }
+    },
+    "scripts": {
+        "test": "phpunit"
+    },
+    "support": {
+        "issues": "https://github.com/XOOPS/xtf/issues",
+        "source": "https://github.com/XOOPS/xtf"
+    },
+    "extra": {
+        "branch-alias": {
+            "dev-master": "1.0.x-dev"
+        }
+    },
+    "minimum-stability": "alpha",
+    "prefer-stable": true
+}
